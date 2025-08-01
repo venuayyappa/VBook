@@ -1,0 +1,110 @@
+body {
+    font-family: tahoma;
+    background-color: #f7f7f7;
+}
+
+.container {
+    width: 800px;
+    margin: auto;
+}
+
+.content {
+    padding: 20px;
+    background-color: white;
+    margin-top: 20px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+#blue_bar {
+    height: 50px;
+    background-color: #405d9b;
+    color: #d9dfeb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+#search_box {
+    width: 400px;
+    height: 20px;
+    border-radius: 5px;
+    border: none;
+    padding: 4px;
+    font-size: 14px;
+}
+
+#nav_links {
+    display: flex;
+    gap: 20px;
+}
+
+#nav_links a {
+    text-decoration: none;
+    color: #d9dfeb;
+    font-size: 14px;
+    font-family: tahoma;
+}
+
+#nav_links a:hover {
+    text-decoration: underline;
+}
+
+.post, .friend, .message {
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+}
+
+.post h2, .friend h2, .message p {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.post p, .friend p, .message small {
+    margin: 5px 0;
+    color: #555;
+}
+
+.comment, .message-form {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.comment {
+    padding: 5px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+.comment h3, .comment p {
+    margin: 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.like-form, .message-form {
+    margin-top: 10px;
+}
+
+.like-button, .message-form button {
+    padding: 5px 10px;
+    background-color: #405d9b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.like-button:hover, .message-form button:hover {
+    background-color: #314a7c;
+}
+
+.message-form textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
