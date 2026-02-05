@@ -40,7 +40,5 @@ This project is developed as part of a **Database Management Systems (DBMS) proj
 | Database | MySQL |
 | Server | XAMPP / Apache |
 
----
 
-## 📁 Directory Structure
 
